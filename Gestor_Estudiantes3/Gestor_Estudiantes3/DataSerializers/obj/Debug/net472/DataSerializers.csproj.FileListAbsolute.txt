@@ -1,0 +1,14 @@
+D:\Downloads\GuiaCompletaProyecto\DataSerializers\obj\Debug\net472\DataSerializers.csproj.AssemblyReference.cache
+D:\Downloads\GuiaCompletaProyecto\DataSerializers\obj\Debug\net472\DataSerializers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\GuiaCompletaProyecto\DataSerializers\obj\Debug\net472\DataSerializers.AssemblyInfoInputs.cache
+D:\Downloads\GuiaCompletaProyecto\DataSerializers\obj\Debug\net472\DataSerializers.AssemblyInfo.cs
+D:\Downloads\GuiaCompletaProyecto\DataSerializers\obj\Debug\net472\DataSerializers.csproj.CoreCompileInputs.cache
+D:\Downloads\Gestor_Estudiantes3\DataSerializers\obj\Debug\net472\DataSerializers.csproj.AssemblyReference.cache
+D:\Downloads\Gestor_Estudiantes3\DataSerializers\obj\Debug\net472\DataSerializers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\Gestor_Estudiantes3\DataSerializers\obj\Debug\net472\DataSerializers.AssemblyInfoInputs.cache
+D:\Downloads\Gestor_Estudiantes3\DataSerializers\obj\Debug\net472\DataSerializers.AssemblyInfo.cs
+D:\Downloads\Gestor_Estudiantes3\DataSerializers\obj\Debug\net472\DataSerializers.csproj.CoreCompileInputs.cache
+D:\Downloads\Gestor_Estudiantes3\DataSerializers\bin\Debug\net472\DataSerializers.dll
+D:\Downloads\Gestor_Estudiantes3\DataSerializers\bin\Debug\net472\DataSerializers.pdb
+D:\Downloads\Gestor_Estudiantes3\DataSerializers\obj\Debug\net472\DataSerializers.dll
+D:\Downloads\Gestor_Estudiantes3\DataSerializers\obj\Debug\net472\DataSerializers.pdb
